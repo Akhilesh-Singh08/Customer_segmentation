@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local configuration
+.env
+.vscode/
+.idea/
+
+# Dataset
+backend/Mall_Customers.csv
+
+# OS files
+.DS_Store
+Thumbs.db

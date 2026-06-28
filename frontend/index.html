@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Segmentation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🛍 Customer Segmentation</h1>
+
+        <p>Retail Store Customer Analysis</p>
+
+        <div class="input-group">
+
+            <label>Age</label>
+            <input
+                type="number"
+                id="age"
+                placeholder="Enter customer age"
+                min="1"
+            >
+
+        </div>
+
+        <div class="input-group">
+
+            <label>Annual Income (₹)</label>
+            <input
+                type="number"
+                id="income"
+                placeholder="Enter annual income in INR"
+                min="0"
+            >
+
+
+        </div>
+
+       <div class="input-group">
+
+    <label>Annual Spending (₹)</label>
+
+    <input
+        type="number"
+        id="spending"
+        placeholder="Enter annual spending in INR"
+        min="0"
+    >
+
+</div>
+
+        <button onclick="predictSegment()">
+
+            Analyze Customer
+
+        </button>
+
+        <div id="result" class="hidden">
+
+    <h2 id="segment"></h2>
+
+    <p id="description"></p>
+
+    <p>
+
+        Estimated Spending Score :
+        <strong id="score"></strong>
+
+    </p>
+
+    <div class="cluster">
+
+        Cluster ID :
+        <span id="cluster"></span>
+
+    </div>
+
+</div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
